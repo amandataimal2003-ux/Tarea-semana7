@@ -1,0 +1,11 @@
+La implementación de plataformas tecnológicas para el registro
+ y consulta de incidencias es fundamental para el desarrollo comunitario 
+y la gestión pública moderna. Estas herramientas democratizan el acceso a la información 
+y abren un canal directo de comunicación entre los ciudadanos y las entidades responsables.
+Al permitir que cualquier persona reporte un problema en tiempo real, se optimizan los tiempos de respuesta y 
+se priorizan las necesidades más urgentes de los sectores vulnerables. Además, la transparencia de poder
+consultar las incidencias de forma pública fomenta la auditoría social, evita la duplicidad de reportes y
+genera un sentido de corresponsabilidad en el cuidado del entorno común. El uso de software con enfoque 
+comunitario reduce las brechas de conectividad y transforma la participación ciudadana
+ en un ejercicio activo, eficiente y respaldado por datos reales y medibles.
+}

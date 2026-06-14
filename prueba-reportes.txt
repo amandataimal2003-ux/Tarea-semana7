@@ -1,0 +1,9 @@
+Al realizar la consulta mediante el método GET a la ruta 
+http://localhost:3000/reportes, el servidor responde devolviendo 
+un arreglo en formato JSON con todos los reportes que han sido registrados 
+previamente a través del método POST. Si el servidor se acaba de encender y
+no se ha enviado nada, la ruta devuelve un arreglo vacío []. Al registrar incidencias,
+se visualizan ordenadas con sus respectivos ID automáticos, tipos y descripciones.
+Cabe destacar que, como los datos se almacenan en un array en la memoria volátil del servidor, 
+si este se detiene o se reinicia, toda la información se borra por completo y la 
+vuelve a quedar vacía.
